@@ -3,7 +3,8 @@ U prvoj sedmici, zaključno sa 8. decembrom 2019, urađeno je sledeće:
   * konstrukcija, inverz, množenje, stepenovanje, poređenje...
 * napisana pomoćna biblioteka sa generičkim funkcijama:
   * jednakost kolekcija iz više nivoa, neke matrične operacije...
-* napisani Catch2 testovi za proveru korektnosti koda.
+* napisani Catch2 testovi za proveru korektnosti koda:
+  * otkrivena greška u logici kad jedan test nije prošao!
 
 U toku druge sedmice očekuje se naredna dorada projekta:
 * implementacija klase koja predstavlja tačku afine ravni,
