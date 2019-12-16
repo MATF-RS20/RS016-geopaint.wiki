@@ -13,4 +13,4 @@ U toku druge sedmice očekuje se naredna dorada projekta:
 
 Stanje programa nakon prve sedmice (testovi jer nema GKI-ja):
 
-[[https://raw.githubusercontent.com/MATF-RS20/RS016-geopaint/7eba8beac2aaf752af02b959d4956b69c2b0a0de/Test/test.png|alt=Slika za prvu sedmicu|width=500px]]
+[[https://raw.githubusercontent.com/MATF-RS20/RS016-geopaint/e1c4704cfc0d51d04953f542c0122606a1ef0f9c/Test/test.png|alt=Slika za prvu sedmicu|width=500px]]
