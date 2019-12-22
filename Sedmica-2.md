@@ -16,6 +16,6 @@ U toku treće sedmice očekuje se naredna dorada projekta:
 * detaljno ispitivanje novih još netestiranih klasa,
 * početak izrade grafičkog korisničkog interfejsa.
 
-Stanje programa nakon druge sedmice (i dalje nema GKI-ja):
+Stanje programa na kraju druge sedmice (i dalje nema GKI-ja):
 
 [[https://raw.githubusercontent.com/MATF-RS20/RS016-geopaint/6778dbbedfd24a3d94234d6fc09645fecc511fec/Test/test.png|alt=Slika za drugu sedmicu|width=500px]]
