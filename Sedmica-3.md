@@ -10,7 +10,7 @@ U trećoj sedmici, zaključno sa 22. decembrom 2019, urađeno je sledeće:
 
 Ovime je ispunjen jedan deo plana zacrtanog na kraju prethodne sedmice, a nije ispunjen deo koji se tiče početka izrade grafičkog korisničkog interfejsa.
 
-Usled drugih obaveza (a, bogami, i rezultata, pošto trenutno niko iz tima nije položio kolokvijum :joy:), neizvesno je hoće li se išta i, ako da, šta tačno raditi u četvrtoj sedmici.
+Usled drugih obaveza, neizvesno je hoće li se išta i, ako da, šta tačno raditi u četvrtoj sedmici. S druge strane, unapred je jasno da će u petoj i šestoj sedmici biti rađeno punom parom, mahom na grafičkom korisničkom intefejsu koji će prikazati rad implementiranih klasa i koji je zapravo centralna zamisao projekta.
 
 Stanje programa na kraju treće sedmice (UML dijagram klasa):
 
