@@ -14,4 +14,4 @@ Usled drugih obaveza, neizvesno je hoće li se išta i, ako da, šta tačno radi
 
 Stanje programa na kraju treće sedmice (UML dijagram klasa):
 
-[[https://raw.githubusercontent.com/MATF-RS20/RS016-geopaint/master/Ostalo/geom.svg|alt=Slika za treću sedmicu|width=800px]]
+[[https://raw.githubusercontent.com/MATF-RS20/RS016-geopaint/c05dcfbcb6b9ca32dc65b887edf9524af29232fa/Ostalo/geom.svg|alt=Slika za treću sedmicu|width=800px]]
