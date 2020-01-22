@@ -3,6 +3,7 @@ U danima nakon odbrane, pokušana je ispravka zamerki iskazanih na odbrani. Izme
   * voidovan argument (C stil) sada je anoniman (C++ stil),
   * neefikasna kombinacija foreacha i binda zamenjena kolekcijskom petljom,
   * konstruktori sada alociraju vektore samo jednom umesto više puta,
+  * unikat je sada siguran za niti, koristi statički pokazivač u dohvataču,
   * previše generička imena alijasa zamenjena sugestivnim,
   * imenom promenljive naglašeno da je ugao u stepenima [Nemanja],
   * razdvojeno zaglavlje od 600 linija na nekoliko manjih [svi],
