@@ -5,7 +5,7 @@ U danima nakon odbrane, pokušana je ispravka zamerki iskazanih na odbrani. Izme
   * konstruktori sada alociraju vektore samo jednom umesto više puta,
   * unikat je sada siguran za niti, koristi statički pokazivač u dohvataču,
   * previše generička imena alijasa zamenjena sugestivnim,
-  * imenom promenljive naglašeno da je ugao u stepenima [Nemanja],
+  * imenom parametra naglašeno da je ugao u stepenima [Nemanja],
   * razdvojeno zaglavlje od 600 linija na nekoliko manjih [svi],
 * obogaćen skup podržanih događaja miša [Nemanja]:
   * praćenje položaja miša kako bi se znale koordinate,
